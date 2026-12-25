@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clanzor Tech | Ideas into software</title>
+<meta name="description" content="Clanzor Tech is a software studio in Lahore, Pakistan. We build web apps, mobile apps and AI chatbots for businesses.">
+<meta property="og:title" content="Clanzor Tech | Ideas into software">
+<meta property="og:description" content="Web apps, mobile apps and AI chatbots for businesses.">
+<meta property="og:image" content="https://muawwaznc.github.io/clanzortech/og-image.png">
+<link rel="icon" href="./favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,600;0,800;1,700&family=Inter:wght@400;500;600&family=Montserrat:wght@300&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+<style>
+:root{--bg:#000;--bg2:#060a14;--card:#0b1120;--line:#18223a;--text:#eef2f8;--muted:#94a2b9;--blue:#1a9cff;--cyan:#16c8ff;--deep:#0a4dff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-size:16px;line-height:1.6;overflow-x:hidden}
+a{color:var(--blue);text-decoration:none}
+a:hover{color:var(--cyan)}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:'Exo 2',sans-serif;line-height:1.15}
+h2{font-size:38px;margin-bottom:10px}
+.eyebrow{font-family:Montserrat,sans-serif;font-weight:300;letter-spacing:6px;color:var(--blue);font-size:13px;text-transform:uppercase;margin-bottom:12px}
+.sub{color:var(--muted);max-width:640px;margin-bottom:40px}
+section{padding:96px 0;position:relative}
+header{position:sticky;top:0;z-index:30;background:rgba(0,0,0,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.nav img{height:40px;mix-blend-mode:screen;display:block}
+.links{display:flex;gap:28px;align-items:center}
+.links a{color:var(--muted);font-weight:500;font-size:15px}
+.links a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:10px;font-weight:600;border:1px solid var(--blue);font-family:Inter,sans-serif;font-size:15px;cursor:pointer}
+.btn.primary{background:linear-gradient(90deg,var(--deep),var(--blue));color:#fff;border-color:transparent}
+.btn.primary:hover{filter:brightness(1.12);color:#fff}
+.btn.ghost{color:var(--text);background:transparent}
+.btn.ghost:hover{background:rgba(26,156,255,.1);color:var(--text)}
+.hero{padding:110px 0 96px;overflow:hidden}
+.glow{position:absolute;width:640px;height:220px;border-radius:40px;transform:rotate(-38deg);pointer-events:none;background:linear-gradient(90deg,rgba(10,77,255,0),rgba(10,90,255,.45) 70%,rgba(26,168,255,.9));filter:blur(3px);opacity:.75}
+.g1{left:-260px;top:-60px}
+.g2{right:-280px;bottom:-40px;transform:rotate(-38deg) scaleX(-1)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:40px;align-items:center;position:relative}
+.hero h1{font-size:60px;font-weight:800}
+.hero h1 em{font-style:italic;color:var(--blue)}
+.hero p{color:var(--muted);font-size:18px;max-width:580px;margin-top:20px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+.hero-mark{justify-self:center;width:100%;max-width:380px;mix-blend-mode:screen}
+.trust{display:flex;gap:34px;flex-wrap:wrap;margin-top:54px;color:var(--muted);font-size:14px}
+.trust b{display:block;font-family:'Exo 2',sans-serif;font-size:26px;color:var(--text)}
+.alt{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;transition:border-color .2s}
+.card:hover{border-color:rgba(26,156,255,.5)}
+.card .ic{width:48px;height:48px;border-radius:12px;display:grid;place-items:center;background:rgba(26,156,255,.12);color:var(--blue);font-size:26px}
+.card h3{font-size:20px;margin:16px 0 8px}
+.card p{color:var(--muted);font-size:15px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tags span{font-size:12.5px;color:#cfe3ff;background:rgba(26,156,255,.12);border:1px solid rgba(26,156,255,.25);padding:3px 10px;border-radius:999px}
+.step .num{font-family:'Exo 2',sans-serif;font-weight:800;font-size:34px;color:var(--blue)}
+.step h3{margin-top:6px}
+.case .badge{display:inline-block;font-size:12px;font-weight:600;color:#fff;background:var(--deep);padding:2px 10px;border-radius:999px;margin-bottom:12px}
+.stack{display:flex;flex-wrap:wrap;gap:10px}
+.stack span{border:1px solid var(--line);background:var(--card);padding:10px 16px;border-radius:10px;font-weight:500;color:var(--text)}
+.founder{display:grid;grid-template-columns:220px 1fr;gap:36px;align-items:center}
+.founder img{width:220px;height:220px;object-fit:cover;border-radius:20px;border:1px solid var(--line)}
+.founder p{color:var(--muted);margin-top:10px}
+.cta{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.contact-list{display:grid;gap:12px}
+.contact-list a{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--text)}
+.contact-list a:hover{border-color:var(--blue)}
+.contact-list i{font-size:22px;color:var(--blue)}
+form{display:grid;gap:12px}
+label{font-size:14px;color:var(--muted)}
+input,select,textarea{width:100%;background:var(--card);border:1px solid var(--line);border-radius:10px;color:var(--text);padding:12px 14px;font:inherit;margin-top:6px}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--blue);border-color:transparent}
+textarea{min-height:130px;resize:vertical}
+footer{padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer img{height:34px;mix-blend-mode:screen}
+@media(max-width:960px){.hero-grid,.cta{grid-template-columns:1fr}.hero-mark{order:-1;max-width:220px}.grid3{grid-template-columns:1fr 1fr}.grid4{grid-template-columns:1fr 1fr}.hero h1{font-size:44px}.founder{grid-template-columns:1fr}}
+@media(max-width:640px){.links a:not(.btn){display:none}.grid3,.grid4{grid-template-columns:1fr}section{padding:68px 0}.nav img{height:32px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+<div class="wrap nav">
+<a href="#top" aria-label="Clanzor Tech home"><img src="./logo.png" alt="Clanzor Tech"></a>
+<nav class="links" aria-label="Main">
+<a href="#services">Services</a>
+<a href="#process">Process</a>
+<a href="#work">Work</a>
+<a href="#about">About</a>
+<a class="btn primary" href="#contact">Start a project</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="glow g1" aria-hidden="true"></div>
+<div class="glow g2" aria-hidden="true"></div>
+<div class="wrap hero-grid">
+<div>
+<div class="eyebrow">Ideas into software</div>
+<h1>We turn your idea into <em>working software.</em></h1>
+<p>Clanzor Tech is a software studio in Lahore, Pakistan. We build web apps, mobile apps and AI chatbots for businesses and work with agencies that need extra .NET and React developers.</p>
+<div class="btns">
+<a class="btn primary" href="#contact"><i class="bx bx-rocket"></i>Start a project</a>
+<a class="btn ghost" href="https://wa.me/923284535624" target="_blank" rel="noopener"><i class="bx bxl-whatsapp"></i>Chat on WhatsApp</a>
+</div>
+<div class="trust">
+<div><b>17</b>Upwork jobs completed</div>
+<div><b>1,100+</b>Hours of client work</div>
+<div><b>Since 2021</b>Working with clients abroad</div>
+</div>
+</div>
+<img class="hero-mark" src="./mark-hero.png" alt="" aria-hidden="true">
+</div>
+</section>
+
+<section id="services" class="alt">
+<div class="wrap">
+<div class="eyebrow">What we build</div>
+<h2>Services</h2>
+<p class="sub">From a first version of your product to fixing the system your business already runs on.</p>
+<div class="grid3">
+<div class="card"><div class="ic"><i class="bx bx-code-alt"></i></div><h3>Web apps &amp; dashboards</h3><p>Custom business apps, admin panels, portals and internal tools that replace spreadsheets and manual work.</p><div class="tags"><span>ASP.NET Core</span><span>React</span><span>SQL Server</span></div></div>
+<div class="card"><div class="ic"><i class="bx bx-bot"></i></div><h3>AI chatbots &amp; automation</h3><p>Chatbots trained on your own content, AI features inside your existing app, and the backend that keeps them fast.</p><div class="tags"><span>OpenAI API</span><span>Chatbots</span><span>APIs</span></div></div>
+<div class="card"><div class="ic"><i class="bx bx-mobile-alt"></i></div><h3>Mobile apps</h3><p>Android and iOS apps from one codebase, taken all the way to the Play Store and App Store.</p><div class="tags"><span>React Native</span><span>Expo</span></div></div>
+<div class="card"><div class="ic"><i class="bx bx-store"></i></div><h3>E-commerce</h3><p>Online stores with seller and buyer roles, order management and the admin tools to run them day to day.</p><div class="tags"><span>.NET</span><span>Django</span><span>Payments</span></div></div>
+<div class="card"><div class="ic"><i class="bx bx-wrench"></i></div><h3>Maintenance &amp; legacy .NET</h3><p>Bug fixes, slow queries, upgrades and new features for older .NET systems, without breaking what works.</p><div class="tags"><span>C#</span><span>ASP.NET MVC</span></div></div>
+<div class="card"><div class="ic"><i class="bx bx-group"></i></div><h3>Developers for agencies</h3><p>Extra .NET and React hands for agencies with more client work than team. We work under your process and brand.</p><div class="tags"><span>White-label</span><span>Part-time</span><span>Full-time</span></div></div>
+</div>
+</div>
+</section>
+
+<section id="process">
+<div class="wrap">
+<div class="eyebrow">How we work</div>
+<h2>Simple, clear process</h2>
+<p class="sub">You always know what's being built, what it costs and when it ships.</p>
+<div class="grid4">
+<div class="card step"><div class="num">01</div><h3>Talk</h3><p>A short call or chat about what you need, who uses it and what success looks like.</p></div>
+<div class="card step"><div class="num">02</div><h3>Plan</h3><p>A written scope with features, timeline and a fixed price or hourly estimate.</p></div>
+<div class="card step"><div class="num">03</div><h3>Build</h3><p>Work in small steps with regular updates and a link you can test along the way.</p></div>
+<div class="card step"><div class="num">04</div><h3>Launch &amp; support</h3><p>Deployment, handover of code and access, and support after launch.</p></div>
+</div>
+</div>
+</section>
+
+<section id="work" class="alt">
+<div class="wrap">
+<div class="eyebrow">Selected work</div>
+<h2>Recent projects</h2>
+<p class="sub">A few projects delivered for clients. Names are left out where the work is under client agreements.</p>
+<div class="grid3">
+<div class="card case"><span class="badge">AI · 5★ review</span><h3>Backend upgrade for an AI chatbot</h3><p>Reworked the backend, sped up the APIs behind the chatbot and connected the AI side to the rest of the product.</p><div class="tags"><span>AI Chatbot</span><span>API</span></div></div>
+<div class="card case"><span class="badge">Web · 5★ review</span><h3>ASP.NET app with CI/CD</h3><p>New features for an MVC app and its Web API, Swagger docs for the client's team, and automatic build and deploy.</p><div class="tags"><span>ASP.NET MVC</span><span>Web API</span><span>CI/CD</span></div></div>
+<div class="card case"><span class="badge">Web + Mobile</span><h3>Athletics club platform</h3><p>A results website with an admin panel, plus a React Native app on the Play Store for results and event media.</p><div class="tags"><span>Blazor</span><span>Azure</span><span>React Native</span></div></div>
+<div class="card case"><span class="badge">Web</span><h3>Construction management platform</h3><p>Took plain HTML templates and delivered a full project and construction management system with charts.</p><div class="tags"><span>Django</span><span>PostgreSQL</span></div></div>
+<div class="card case"><span class="badge">Web</span><h3>Reporting system</h3><p>A C# and SQL Server reporting system built over about 325 hours of work, rated 5 stars.</p><div class="tags"><span>C#</span><span>SQL Server</span></div></div>
+<div class="card case"><span class="badge">Web</span><h3>Internal management system</h3><p>Role-based web app for admins and users with orders, inventory and image uploads.</p><div class="tags"><span>ASP.NET MVC</span><span>Entity Framework</span></div></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="eyebrow">Our stack</div>
+<h2>Tools we build with</h2>
+<p class="sub">Proven technology that your future developers will also know.</p>
+<div class="stack">
+<span>C#</span><span>ASP.NET Core</span><span>ASP.NET MVC</span><span>Blazor</span><span>React</span><span>React Native</span><span>Node.js</span><span>Python / Django</span><span>SQL Server</span><span>PostgreSQL</span><span>MongoDB</span><span>OpenAI API</span><span>Azure</span><span>CI/CD</span>
+</div>
+</div>
+</section>
+
+<section id="about" class="alt">
+<div class="wrap founder">
+<img src="./founder.jpg" alt="Muawwaz Naeem Chishti, founder of Clanzor Tech">
+<div>
+<div class="eyebrow">About us</div>
+<h2>Built by a developer, not a sales team</h2>
+<p>Clanzor Tech was started by Muawwaz Naeem Chishti, a Computer Engineering graduate of UET Lahore and full stack .NET developer who has worked with clients abroad since 2021. When you work with us, you talk directly to the people writing your code.</p>
+<div class="btns"><a class="btn ghost" href="https://muawwaznc.github.io/Portfolio/" target="_blank" rel="noopener">Founder's portfolio</a><a class="btn ghost" href="https://www.linkedin.com/company/clanzortech/" target="_blank" rel="noopener"><i class="bx bxl-linkedin"></i>LinkedIn</a></div>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap cta">
+<div>
+<div class="eyebrow">Let's talk</div>
+<h2>Have a project in mind?</h2>
+<p class="sub">Tell us what you're building. We usually reply the same day with questions and a rough plan.</p>
+<div class="contact-list">
+<a href="mailto:muawwaznc@gmail.com"><i class="bx bx-envelope"></i>muawwaznc@gmail.com</a>
+<a href="https://wa.me/923284535624" target="_blank" rel="noopener"><i class="bx bxl-whatsapp"></i>WhatsApp: +92 328 4535624</a>
+<a href="https://www.linkedin.com/company/clanzortech/" target="_blank" rel="noopener"><i class="bx bxl-linkedin"></i>Clanzor Tech on LinkedIn</a>
+<a href="https://www.upwork.com/freelancers/~01c88a949deee755d8" target="_blank" rel="noopener"><i class="bx bxl-upwork"></i>Hire us on Upwork</a>
+</div>
+</div>
+<form id="contactForm">
+<label>Your name<input id="cName" type="text" required autocomplete="name"></label>
+<label>Your email<input id="cEmail" type="email" required autocomplete="email"></label>
+<label>What do you need?<select id="cType"><option>Web app or dashboard</option><option>AI chatbot or automation</option><option>Mobile app</option><option>E-commerce</option><option>Fix or upgrade an existing system</option><option>Developers for my agency</option><option>Something else</option></select></label>
+<label>Tell us about it<textarea id="cMsg" required></textarea></label>
+<button type="submit" class="btn primary"><i class="bx bx-send"></i>Send message</button>
+</form>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<img src="./logo.png" alt="Clanzor Tech">
+<span>© <span id="yr">2026</span> Clanzor Tech · Lahore, Pakistan · Ideas into software</span>
+</div>
+</footer>
+
+<script>
+document.getElementById('yr').textContent = new Date().getFullYear();
+document.getElementById('contactForm').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var n = document.getElementById('cName').value.trim();
+  var em = document.getElementById('cEmail').value.trim();
+  var t = document.getElementById('cType').value;
+  var m = document.getElementById('cMsg').value.trim();
+  var body = 'Project type: ' + t + '\n\n' + m + '\n\n' + n + '\n' + em;
+  window.location.href = 'mailto:muawwaznc@gmail.com?subject=' + encodeURIComponent('Clanzor Tech enquiry: ' + t) + '&body=' + encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
